@@ -6251,6 +6251,7 @@ a:hover { color: #a94d25; }
 }
 
 .about-experience-badge strong { color: #f8d979; }
+.about-experience-badge span { color: #ffffff; }
 .about-content .subtitle,
 .contact .section-category { color: var(--accent-color); }
 .about .about-content h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
