@@ -5985,9 +5985,10 @@ a:hover { color: #a94d25; }
 
 .header {
   padding: 0;
-  border-bottom: 1px solid rgba(24, 60, 90, .1);
-  background: rgba(255, 255, 255, .97);
-  box-shadow: 0 3px 14px rgba(24, 60, 90, .04);
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
+  background: var(--heading-color);
+  box-shadow: 0 4px 16px rgba(24, 60, 90, .14);
+  transition: background-color .25s ease, box-shadow .25s ease;
 }
 
 .header .header-container {
@@ -6000,16 +6001,18 @@ a:hover { color: #a94d25; }
 }
 
 .header .logo h1 {
-  color: var(--heading-color);
+  color: #ffffff;
   font-size: 1.08rem;
+  transition: color .25s ease;
 }
 
 @media (min-width: 1200px) {
   .header .navmenu a,
   .header .navmenu a:focus {
     padding: 9px 11px;
-    color: #334e62;
+    color: rgba(255, 255, 255, .92);
     font-size: .86rem;
+    transition: color .25s ease, background-color .25s ease;
   }
 
   .header .navmenu li:last-child a {
@@ -6459,4 +6462,73 @@ a:hover { color: #a94d25; }
   .hero .hero-stats .stat-number { font-size: .96rem; }
   .community-event { grid-template-columns: 58px minmax(0, 1fr); gap: 12px; }
   .event-date-block { width: 56px; }
+}
+
+.header .navmenu a:hover,
+.header .navmenu a:focus-visible,
+.header .navmenu .active,
+.header .navmenu .active:focus {
+  color: #ffffff;
+  background: rgba(255, 255, 255, .13);
+}
+
+body.scrolled .header {
+  border-bottom: 1px solid var(--soft-border);
+  background: rgba(255, 255, 255, .98);
+  box-shadow: 0 4px 16px rgba(24, 60, 90, .08);
+  backdrop-filter: blur(12px);
+}
+
+body.scrolled .header .logo h1 { color: var(--heading-color); }
+
+body.scrolled .header .navmenu a,
+body.scrolled .header .navmenu a:focus {
+  color: #334e62;
+}
+
+body.scrolled .header .navmenu a:hover,
+body.scrolled .header .navmenu a:focus-visible,
+body.scrolled .header .navmenu .active,
+body.scrolled .header .navmenu .active:focus {
+  color: var(--heading-color);
+  background: #e8eff3;
+}
+
+body.scrolled .header .navmenu li:last-child a,
+body.scrolled .header .navmenu li:last-child a:hover {
+  color: #ffffff;
+  background: var(--accent-color);
+}
+
+.mobile-nav-toggle {
+  border-color: rgba(255, 255, 255, .65);
+  background: transparent;
+  color: #ffffff;
+}
+
+body.scrolled .mobile-nav-toggle {
+  border-color: var(--heading-color);
+  background: var(--heading-color);
+  color: #ffffff;
+}
+
+@media (max-width: 1199px) {
+  .header .navmenu a,
+  .header .navmenu a:focus,
+  body.scrolled .header .navmenu a,
+  body.scrolled .header .navmenu a:focus {
+    color: var(--heading-color);
+  }
+
+  .header .navmenu a:hover,
+  .header .navmenu a:focus-visible,
+  .header .navmenu .active,
+  .header .navmenu .active:focus,
+  body.scrolled .header .navmenu a:hover,
+  body.scrolled .header .navmenu a:focus-visible,
+  body.scrolled .header .navmenu .active,
+  body.scrolled .header .navmenu .active:focus {
+    color: var(--heading-color);
+    background: #e8eff3;
+  }
 }
