@@ -5930,7 +5930,7 @@ body.scrolled .header .header-container {
 
 /* Formal community-leadership palette and tighter page rhythm */
 :root {
-  --background-color: #fbf9f5;
+  --background-color: #ffffff;
   --default-color: #384752;
   --heading-color: #183c5a;
   --accent-color: #d66b37;
@@ -5986,7 +5986,7 @@ a:hover { color: #a94d25; }
 .header {
   padding: 0;
   border-bottom: 1px solid rgba(24, 60, 90, .1);
-  background: rgba(251, 249, 245, .97);
+  background: rgba(255, 255, 255, .97);
   box-shadow: 0 3px 14px rgba(24, 60, 90, .04);
 }
 
@@ -6047,7 +6047,7 @@ a:hover { color: #a94d25; }
   padding: clamp(26px, 4vw, 48px);
   border: 1px solid #dfe7eb;
   border-radius: 22px;
-  background: linear-gradient(110deg, #edf2f5 0%, #f5f4ef 68%, #f6e8df 100%);
+  background: linear-gradient(110deg, #f1f5f7 0%, #ffffff 68%, #f5f7f8 100%);
 }
 
 .hero > .container::after { display: none; }
@@ -6229,7 +6229,7 @@ a:hover { color: #a94d25; }
   color: var(--heading-color);
 }
 
-.about { background: #edf2f4; }
+.about { background: #f3f6f8; }
 .about > .section-title { display: block; }
 .about .about-image { max-width: 470px; margin: 0 auto; }
 
@@ -6285,7 +6285,7 @@ a:hover { color: #a94d25; }
   font-size: .88rem;
 }
 
-.portfolio { background: #f2ede4; }
+.portfolio { background: #f5f7f8; }
 
 .portfolio .portfolio-filters-container { margin-bottom: 20px; }
 
@@ -6324,7 +6324,7 @@ a:hover { color: #a94d25; }
   line-height: 1.55;
 }
 
-.contact { background: #edf2f4; }
+.contact { background: #f3f6f8; }
 
 .contact .contact-form {
   padding: 16px;
@@ -6395,7 +6395,7 @@ a:hover { color: #a94d25; }
 .blog-listing-page .story-feature .story-image { min-height: 300px; }
 .blog-listing-page .story-feature .story-copy { padding: 26px; }
 .blog-listing-page .story-tile { min-height: 240px; background: #e8eff3; }
-.blog-listing-page .story-tile:nth-of-type(odd) { background: #f5e9df; }
+.blog-listing-page .story-tile:nth-of-type(odd) { background: #f3f6f8; }
 
 .blog-listing-page .post-card {
   border-color: var(--soft-border);
